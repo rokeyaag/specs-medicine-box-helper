@@ -1,0 +1,89 @@
+{
+  "step": "proxy",
+  "status": "ok",
+  "errors": [],
+  "deviations": [],
+  "retries": 0,
+  "proxies": [
+    {
+      "name": "VirtualTable",
+      "path": "Assets/GeneratedMeshes/VirtualTable.glb",
+      "status": "ok",
+      "primitive": "box",
+      "target_size_cm": "65,4,40",
+      "aabb_cm": [65.0, 4.0, 40.0],
+      "grounded": true,
+      "replaced_by_step": "mesh"
+    },
+    {
+      "name": "MedicineBoxBase",
+      "path": "Assets/GeneratedMeshes/MedicineBoxBase.glb",
+      "status": "ok",
+      "primitive": "box",
+      "target_size_cm": "30,7.5,20",
+      "aabb_cm": [30.0, 7.5, 20.0],
+      "grounded": true,
+      "replaced_by_step": "mesh"
+    },
+    {
+      "name": "MedicineBoxLid",
+      "path": "Assets/GeneratedMeshes/MedicineBoxLid.glb",
+      "status": "ok",
+      "primitive": "box",
+      "target_size_cm": "30,2.5,20",
+      "aabb_cm": [30.0, 2.5, 20.0],
+      "grounded": true,
+      "replaced_by_step": "mesh"
+    },
+    {
+      "name": "MedicineBottleBlue",
+      "path": "Assets/GeneratedMeshes/MedicineBottleBlue.glb",
+      "status": "ok",
+      "primitive": "cylinder",
+      "target_size_cm": "4.5,7.2,4.5",
+      "aabb_cm": [4.5, 7.2, 4.5],
+      "grounded": true,
+      "replaced_by_step": "mesh"
+    },
+    {
+      "name": "MedicineVialAmber",
+      "path": "Assets/GeneratedMeshes/MedicineVialAmber.glb",
+      "status": "ok",
+      "primitive": "cylinder",
+      "target_size_cm": "4.2,7.5,4.2",
+      "aabb_cm": [4.2, 7.5, 4.2],
+      "grounded": true,
+      "replaced_by_step": "mesh"
+    },
+    {
+      "name": "MedicineBlisterPack",
+      "path": "Assets/GeneratedMeshes/MedicineBlisterPack.glb",
+      "status": "ok",
+      "primitive": "box",
+      "target_size_cm": "5,7.0,1.8",
+      "aabb_cm": [5.0, 7.0, 1.8],
+      "grounded": true,
+      "replaced_by_step": "mesh"
+    },
+    {
+      "name": "MedicineInhalerTeal",
+      "path": "Assets/GeneratedMeshes/MedicineInhalerTeal.glb",
+      "status": "ok",
+      "primitive": "box",
+      "target_size_cm": "4.5,7.5,3.5",
+      "aabb_cm": [4.5, 7.5, 3.5],
+      "grounded": true,
+      "replaced_by_step": "mesh"
+    },
+    {
+      "name": "MedicineCartonCoral",
+      "path": "Assets/GeneratedMeshes/MedicineCartonCoral.glb",
+      "status": "ok",
+      "primitive": "box",
+      "target_size_cm": "4.5,6.8,3.5",
+      "aabb_cm": [4.5, 6.8, 3.5],
+      "grounded": true,
+      "replaced_by_step": "mesh"
+    }
+  ]
+}

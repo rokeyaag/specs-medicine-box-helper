@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/28bccb0d-0e0a-4f23-af92-ab226ee201f1>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 1ab40c64-4df9-4d0c-accb-e75a83d4426a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 1ab40c64-4df9-4d0c-accb-e75a83d4426a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> fab1969b-bf5c-43ba-b99c-656b7f5507f3
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/fab1969b-bf5c-43ba-b99c-656b7f5507f3>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 117e87ac-29c0-4975-a567-271d822ff302
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    accentColor: false
+    cardBackingColor: false
+    doseStatusLabelPrefix: false
+    morningIcon: false
+    nightIcon: false
+    noonIcon: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - accentColor: !<Vec4> {x: 0.220000, y: 0.880000, z: 0.800000, w: 1.000000}
+      cardBackingColor: !<Vec4> {x: 0.070000, y: 0.100000, z: 0.130000, w: 0.920000}
+      doseStatusLabelPrefix: DOSE
+      morningIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      noonIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      nightIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">MedicineBoxDoseSelectorUI – Daily Dose Selector</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">Settings</span>"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec4 accentColor = "{0.22,0.88,0.80,1}" {"hint":"Highlight color applied to the active dose button label", "widget":"color"}'
+    - '// @input vec4 cardBackingColor = "{0.16,0.22,0.30,0.95}" {"hint":"Subtle dark backing plate color for additive display contrast", "widget":"color"}'
+    - '// @input string doseStatusLabelPrefix = "DOSE" {"hint":"Label suffix/prefix shown next to the active dose name in the status header"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">Icons</span>"}'
+    - '// @ui {"widget":"group_start", "label":"Icons"}'
+    - '// @input Asset.Texture morningIcon {"hint":"Optional icon override for the Morning dose button"}'
+    - '// @input Asset.Texture noonIcon {"hint":"Optional icon override for the Noon dose button"}'
+    - '// @input Asset.Texture nightIcon {"hint":"Optional icon override for the Night dose button"}'
+    - '// @ui {"widget":"group_end"}'

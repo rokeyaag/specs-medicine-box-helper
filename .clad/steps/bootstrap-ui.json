@@ -1,0 +1,18 @@
+{
+  "step": "bootstrap-ui",
+  "status": "blocked",
+  "errors": [
+    "MCP permission prompt for ls-clad_lens-studio/asset-graphql timed out waiting for user response after 60s.",
+    "MCP permission prompt for ls-clad_lens-studio/VirtualScene timed out waiting for user response after 60s.",
+    "Blocked before querying ThemeManager asset path, applying VirtualScene UI roots/ThemeManager, or saving via ExecuteEditorCode."
+  ],
+  "deviations": [
+    "ImageMaterial grep across Assets/Scripts/*.ts returned 0 hits (Assets/Scripts/ contains MedicineBoxAudioController.ts, MedicineBoxController.ts, MedicineBoxDoseSelectorUI.ts, MedicineBoxMain.ts, MedicineBoxPrescriptionCardUI.ts, MedicineBoxSceneContracts.ts, MedicineBoxState.ts)."
+  ],
+  "retries": 0,
+  "applies_used": 0,
+  "created_roots": [],
+  "apply_errors": [],
+  "ui_components_attached": [],
+  "created_assets": []
+}

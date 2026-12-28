@@ -1,0 +1,54 @@
+{
+  "step": "icon",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Requested icon 'close' resolved inside IconSelector to existing packed package asset 'Packages/Icons.lspkg/Iconography/System/close.png' (assetId: 14ce1f8d-2a45-40bc-8933-110c2a45c082) rather than creating Assets/Icons/close.png. Substituted curated Material icon 'cancel' imported to Assets/Icons/cancel.png (15554 bytes) so UI scripts can load it with requireAsset('../Icons/cancel.png')."
+  ],
+  "retries": 2,
+  "imported": [
+    {
+      "requestedName": "wb_sunny",
+      "assetName": "wb_sunny",
+      "path": "Assets/Icons/wb_sunny.png",
+      "assetId": "d52df8b7-88be-4c3e-9f92-679a56a16582",
+      "bytes": 16673
+    },
+    {
+      "requestedName": "light_mode",
+      "assetName": "light_mode",
+      "path": "Assets/Icons/light_mode.png",
+      "assetId": "38932b46-7ee5-4bd5-88dd-ce49e24a2ac5",
+      "bytes": 16773
+    },
+    {
+      "requestedName": "bedtime",
+      "assetName": "bedtime",
+      "path": "Assets/Icons/bedtime.png",
+      "assetId": "26d628b5-6257-4f2b-8fa5-bf3d00c0f1c3",
+      "bytes": 11184
+    },
+    {
+      "requestedName": "check_circle",
+      "assetName": "check_circle",
+      "path": "Assets/Icons/check_circle.png",
+      "assetId": "d303ee3a-7c05-44c7-b62a-376a1b7dec94",
+      "bytes": 13780
+    },
+    {
+      "requestedName": "medication",
+      "assetName": "medication",
+      "path": "Assets/Icons/medication.png",
+      "assetId": "54f8ea16-c19d-4813-a496-74fc8dda23a2",
+      "bytes": 8578
+    },
+    {
+      "requestedName": "close",
+      "assetName": "cancel",
+      "path": "Assets/Icons/cancel.png",
+      "assetId": "13710d1b-f268-404f-82ae-d6b4768ff436",
+      "bytes": 15554
+    }
+  ],
+  "failed_icons": []
+}

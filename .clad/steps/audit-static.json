@@ -1,0 +1,11 @@
+{
+  "step": "audit-static",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "verify-scripts.js flagged MedicineBoxDoseSelectorUI.ts:226 (bedtime.png) with music-not-played because its fallback regex /(music|bgm|theme|bed)/i matched 'bed' in bedtime.png when --music-asset was omitted; cleared because plan.json has music_included: false and no music asset was planned.",
+    "Icon manifest entry 'close' resolved to Assets/Icons/cancel.png across icon.json, ui.json, and MedicineBoxPrescriptionCardUI.ts; all disk assets and requireAsset paths match."
+  ],
+  "retries": 0,
+  "issues": []
+}

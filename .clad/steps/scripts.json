@@ -1,0 +1,47 @@
+{
+  "step": "scripts",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "MedicineBoxSceneContracts.ts uses 5.2 x 8.0 x 6.0 cm colliders for the 5 medicine slots (instead of 6.0 x 8.0 x 6.0 cm) so adjacent 5.4 cm compartments retain 0.2 cm clearance without overlap.",
+    "RecompileTypeScriptTool MCP permission prompt timed out waiting for user response; recorded recompile_status: skipped so the downstream bootstrap/orchestrator can trigger TypeScript compilation."
+  ],
+  "retries": 0,
+  "scripts": [
+    {
+      "path": "Assets/Scripts/MedicineBoxSceneContracts.ts",
+      "role": "contracts"
+    },
+    {
+      "path": "Assets/Scripts/MedicineBoxState.ts",
+      "role": "state"
+    },
+    {
+      "path": "Assets/Scripts/MedicineBoxAudioController.ts",
+      "role": "audio_controller"
+    },
+    {
+      "path": "Assets/Scripts/MedicineBoxController.ts",
+      "role": "box_controller"
+    },
+    {
+      "path": "Assets/Scripts/MedicineBoxMain.ts",
+      "role": "entry"
+    }
+  ],
+  "recompile_status": "skipped",
+  "lifecycle_gate": "passed",
+  "aabb_applied": true,
+  "animation_gated": [],
+  "package_doc_provenance": {
+    "InteractionKit": {
+      "version": "4.0.0",
+      "docs_read": [
+        "README.md",
+        "Docs/api-status.md",
+        "Components/Interaction/Interactable/Interactable.ts (outline + source)",
+        "Components/Interaction/InteractableManipulation/InteractableManipulation.ts (outline + source)"
+      ]
+    }
+  }
+}

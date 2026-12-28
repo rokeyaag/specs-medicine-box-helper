@@ -1,0 +1,338 @@
+{
+  "step": "plan",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "is_authorized is false: AI-generated 3D models, images, and RSG tokens are unavailable until sign-in; meshes will use offline backends."
+  ],
+  "retries": 0,
+  "tier": "interactive",
+  "theme": {
+    "style": "realistic, clean, modern",
+    "palette": "warm light-oak brown, matte white, clinical teal, soft amber, cool slate grey, coral accent",
+    "mood": "calm, clear, practical"
+  },
+  "assets": [
+    {
+      "type": "mesh",
+      "name": "VirtualTable",
+      "description": "A rectangular modern matte light-oak tabletop slab with softly chamfered edges and subtle natural wood grain",
+      "target_size_cm": "65,4,40",
+      "animate": "no",
+      "rest": "flat_on_surface"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineBoxBase",
+      "description": "A matte white rectangular medicine organizer tray with rounded outer corners, five open rectangular interior compartments, and a clinical teal upper rim",
+      "target_size_cm": "30,7.5,20",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineBoxLid",
+      "description": "A flat rectangular translucent-white organizer lid with rounded corners, clinical teal perimeter trim, and a small raised front grip tab",
+      "target_size_cm": "30,2.5,20",
+      "animate": "no",
+      "rest": "flat_on_surface"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineBottleBlue",
+      "description": "A cylindrical matte white plastic pill bottle with a ribbed clinical-blue screw cap and a clean wrap-around light-blue label band",
+      "target_size_cm": "4.5,7.2,4.5",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineVialAmber",
+      "description": "A tall translucent amber cylindrical prescription vial with a white child-resistant snap cap and a crisp white front label",
+      "target_size_cm": "4.2,7.5,4.2",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineBlisterPack",
+      "description": "A slim rectangular silver foil and clinical-teal plastic tablet blister card with six raised oval capsule domes in two neat rows",
+      "target_size_cm": "5,7.0,1.8",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineInhalerTeal",
+      "description": "An L-shaped clinical-teal plastic metered-dose inhaler boot with a silver-white top canister and a matte white mouthpiece cap",
+      "target_size_cm": "4.5,7.5,3.5",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineCartonCoral",
+      "description": "A compact rectangular matte white and soft-coral medicine carton with clean stripe accents and crisp folded edges",
+      "target_size_cm": "4.5,6.8,3.5",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "sfx",
+      "name": "BoxToggleSfx",
+      "description": "crisp plastic organizer latch click and gentle lid slide"
+    },
+    {
+      "type": "sfx",
+      "name": "DoseSwitchSfx",
+      "description": "soft warm two-note chime indicating a scheduled dose is due"
+    },
+    {
+      "type": "sfx",
+      "name": "MedicineTakenSfx",
+      "description": "gentle positive confirmation chime for marking a medicine taken"
+    },
+    {
+      "type": "icon",
+      "name": "wb_sunny",
+      "description": "Morning dose button icon"
+    },
+    {
+      "type": "icon",
+      "name": "light_mode",
+      "description": "Noon dose button icon"
+    },
+    {
+      "type": "icon",
+      "name": "bedtime",
+      "description": "Night dose button icon"
+    },
+    {
+      "type": "icon",
+      "name": "check_circle",
+      "description": "Taken confirmation button icon"
+    },
+    {
+      "type": "icon",
+      "name": "medication",
+      "description": "Prescription card medicine header icon"
+    },
+    {
+      "type": "icon",
+      "name": "close",
+      "description": "Put back or close prescription card button icon"
+    },
+    {
+      "type": "ui",
+      "name": "DoseSelectorUI",
+      "description": "Three-dose daily time selector anchored along the back edge of the medicine box with active dose and due count readout",
+      "elements": [
+        {
+          "element": "hud-panel",
+          "name": "doseStatusPanel",
+          "description": "Compact status header showing active dose period and how many medicines are still due",
+          "labels": [
+            "MORNING DOSE",
+            "5 of 5 due"
+          ],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "morningButton",
+          "description": "Large button to select the Morning dose time",
+          "labels": [
+            "Morning"
+          ],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "noonButton",
+          "description": "Large button to select the Noon dose time",
+          "labels": [
+            "Noon"
+          ],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "nightButton",
+          "description": "Large button to select the Night dose time",
+          "labels": [
+            "Night"
+          ],
+          "container": "frame"
+        }
+      ]
+    },
+    {
+      "type": "ui",
+      "name": "PrescriptionCardUI",
+      "description": "High-contrast floating prescription card appearing beside the held or selected medicine, starts hidden",
+      "elements": [
+        {
+          "element": "hud-panel",
+          "name": "prescriptionInfoPanel",
+          "description": "High-contrast card displaying medicine name, dosage instructions, and scheduled times on a subtle dark backing",
+          "labels": [
+            "Amoxicillin 500mg",
+            "1 capsule with water",
+            "Take: Morning & Night",
+            "Due now"
+          ],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "takenButton",
+          "description": "Large primary Taken button that marks the medicine done for the active dose and hides the card",
+          "labels": [
+            "Taken"
+          ],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "putBackButton",
+          "description": "Secondary button to put the medicine back into the box and hide the card",
+          "labels": [
+            "Put Back"
+          ],
+          "container": "frame"
+        }
+      ]
+    }
+  ],
+  "music_included": false,
+  "spatial_layout": [
+    {
+      "name": "VirtualTable",
+      "position_cm": { "x": 0, "y": -29, "z": -70 },
+      "size_cm": { "x": 65, "y": 4, "z": 40 },
+      "frame": "world (min-Y = 0 grounded; top face at y = -25 cm)",
+      "relationship": "Primary surface supporting MedicineBoxBase"
+    },
+    {
+      "name": "MedicineBoxBase",
+      "position_cm": { "x": 0, "y": -25, "z": -70 },
+      "size_cm": { "x": 30, "y": 7.5, "z": 20 },
+      "frame": "world (min-Y = 0 grounded; rim at y = -17.5 cm, interior tray floor at y = -23.8 cm)",
+      "relationship": "on VirtualTable (footprint 30x20 < 65x40)"
+    },
+    {
+      "name": "MedicineBoxLid",
+      "position_cm": { "x": 0, "y": -17.5, "z": -70 },
+      "size_cm": { "x": 30, "y": 2.5, "z": 20 },
+      "frame": "world (min-Y = 0 grounded; closed top at y = -15.0 cm; slides +0.5 cm up and 21 cm back to z = -91 when open)",
+      "relationship": "on MedicineBoxBase rim when closed; behind box at z = -91 (y = -17.0..-14.5) when open"
+    },
+    {
+      "name": "MedicineBottleBlue",
+      "position_cm": { "x": -10.8, "y": -23.8, "z": -70 },
+      "size_cm": { "x": 4.5, "y": 7.2, "z": 4.5 },
+      "frame": "world (min-Y = 0 grounded)",
+      "relationship": "on MedicineBoxBase interior tray slot 1; near MedicineVialAmber"
+    },
+    {
+      "name": "MedicineVialAmber",
+      "position_cm": { "x": -5.4, "y": -23.8, "z": -70 },
+      "size_cm": { "x": 4.2, "y": 7.5, "z": 4.2 },
+      "frame": "world (min-Y = 0 grounded)",
+      "relationship": "on MedicineBoxBase interior tray slot 2; near slot 1 and 3"
+    },
+    {
+      "name": "MedicineBlisterPack",
+      "position_cm": { "x": 0, "y": -23.8, "z": -70 },
+      "size_cm": { "x": 5, "y": 7.0, "z": 1.8 },
+      "frame": "world (min-Y = 0 grounded)",
+      "relationship": "on MedicineBoxBase interior tray slot 3; near slot 2 and 4"
+    },
+    {
+      "name": "MedicineInhalerTeal",
+      "position_cm": { "x": 5.4, "y": -23.8, "z": -70 },
+      "size_cm": { "x": 4.5, "y": 7.5, "z": 3.5 },
+      "frame": "world (min-Y = 0 grounded)",
+      "relationship": "on MedicineBoxBase interior tray slot 4; near slot 3 and 5"
+    },
+    {
+      "name": "MedicineCartonCoral",
+      "position_cm": { "x": 10.8, "y": -23.8, "z": -70 },
+      "size_cm": { "x": 4.5, "y": 6.8, "z": 3.5 },
+      "frame": "world (min-Y = 0 grounded)",
+      "relationship": "on MedicineBoxBase interior tray slot 5; near MedicineInhalerTeal"
+    },
+    {
+      "name": "DoseSelectorUI",
+      "position_cm": { "x": 0, "y": -6, "z": -82 },
+      "size_cm": { "x": 30, "y": 9, "z": 2 },
+      "frame": "world scene-root (y spans -10.5..-1.5 cm, >=4 cm above open/closed lid, inside camera FOV)",
+      "relationship": "behind MedicineBoxBase along back edge; depth >= 10 cm behind PrescriptionCardUI"
+    },
+    {
+      "name": "PrescriptionCardUI",
+      "position_cm": { "x": 0, "y": 3, "z": -68 },
+      "size_cm": { "x": 28, "y": 18, "z": 2 },
+      "frame": "world scene-root (starts hidden; dynamically follows ~15 cm above held/selected medicine, clamped in FOV)",
+      "relationship": "far in depth (+14 cm in front of DoseSelectorUI) and elevated above box/medicines"
+    }
+  ],
+  "script_plan": {
+    "files": [
+      "Assets/Scripts/MedicineBoxMain.ts",
+      "Assets/Scripts/MedicineBoxState.ts",
+      "Assets/Scripts/MedicineBoxController.ts",
+      "Assets/Scripts/MedicineBoxAudioController.ts",
+      "Assets/Scripts/MedicineBoxSceneContracts.ts",
+      "Assets/Scripts/MedicineBoxDoseSelectorUI.ts",
+      "Assets/Scripts/MedicineBoxPrescriptionCardUI.ts"
+    ],
+    "packages": [
+      "UIKit",
+      "InteractionKit"
+    ],
+    "ownership": {
+      "Assets/Scripts/MedicineBoxMain.ts": "Entry @component: owns lifecycle (onAwake/OnStartEvent), @input wiring, state-to-UI sync, UI event routing, and audio triggers.",
+      "Assets/Scripts/MedicineBoxState.ts": "Pure domain state & prescription data: 5 medicines, 3 daily doses (Morning/Noon/Night), box open/closed, selected medicine, taken status per dose, due-count calculation.",
+      "Assets/Scripts/MedicineBoxController.ts": "InteractionKit lid toggle animation/open-close, 5 medicine Interactable+InteractableManipulation grab/pinch/release handlers, active-dose highlight indicators, and slot return detection.",
+      "Assets/Scripts/MedicineBoxAudioController.ts": "Centralized SFX playback for BoxToggleSfx, DoseSwitchSfx, and MedicineTakenSfx.",
+      "Assets/Scripts/MedicineBoxSceneContracts.ts": "Stable asset paths, scene root names, and slot coordinates shared across scripts and bootstrap.",
+      "Assets/Scripts/MedicineBoxDoseSelectorUI.ts": "UIKit passive view for Morning/Noon/Night dose selector buttons and due-count status readout.",
+      "Assets/Scripts/MedicineBoxPrescriptionCardUI.ts": "UIKit passive view for high-contrast floating prescription card (name, dosage, schedule, Taken and Put Back buttons; starts hidden)."
+    },
+    "exposure_plan": {
+      "MedicineBoxMain.ts": "References: doseSelectorUI, prescriptionCardUI, boxController, audioController. Settings: defaultDose (Morning/Noon/Night), cardOffsetYCm, cardOffsetZCm.",
+      "MedicineBoxController.ts": "References: boxLidObject, boxLidInteractable, 5 medicine root SceneObjects and highlight visuals. Settings: lidSlideBackCm, lidLiftCm, putBackRadiusCm, dueHighlightColor.",
+      "MedicineBoxAudioController.ts": "References: boxToggleAudio, doseSwitchAudio, medicineTakenAudio. Settings: sfxVolume.",
+      "MedicineBoxDoseSelectorUI.ts": "Settings: accentColor, cardBackingColor, doseStatusLabelPrefix.",
+      "MedicineBoxPrescriptionCardUI.ts": "Settings: cardBackingColor, primaryTextColor, takenButtonColor."
+    }
+  },
+  "ui_api": [
+    {
+      "path": "Assets/Scripts/MedicineBoxDoseSelectorUI.ts",
+      "class_name": "MedicineBoxDoseSelectorUI",
+      "public_methods": [
+        "setActiveDose(doseLabel: string, dueCount: number, totalForDose: number): void",
+        "setBoxStatus(isOpen: boolean): void"
+      ],
+      "events": [
+        "onSelectDose: PublicApi<string>"
+      ]
+    },
+    {
+      "path": "Assets/Scripts/MedicineBoxPrescriptionCardUI.ts",
+      "class_name": "MedicineBoxPrescriptionCardUI",
+      "public_methods": [
+        "showPrescription(medicineId: string, name: string, dosage: string, scheduleText: string, statusText: string, canMarkTaken: boolean): void",
+        "hidePrescription(): void",
+        "setCardWorldPosition(worldPos: vec3): void",
+        "isCardVisible(): boolean"
+      ],
+      "events": [
+        "onMarkTaken: PublicApi<string>",
+        "onPutBack: PublicApi<string>"
+      ]
+    }
+  ]
+}

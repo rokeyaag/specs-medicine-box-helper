@@ -1,0 +1,189 @@
+{
+  "step": "plan-assets",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "is_authorized is false: AI-generated 3D models, images, and RSG tokens are unavailable until sign-in; meshes will use offline backends."
+  ],
+  "retries": 0,
+  "tier": "interactive",
+  "theme": {
+    "style": "realistic, clean, modern",
+    "palette": "warm light-oak brown, matte white, clinical teal, soft amber, cool slate grey, coral accent",
+    "mood": "calm, clear, practical"
+  },
+  "assets": [
+    {
+      "type": "mesh",
+      "name": "VirtualTable",
+      "description": "A rectangular modern matte light-oak tabletop slab with softly chamfered edges and subtle natural wood grain",
+      "target_size_cm": "65,4,40",
+      "animate": "no",
+      "rest": "flat_on_surface"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineBoxBase",
+      "description": "A matte white rectangular medicine organizer tray with rounded outer corners, five open rectangular interior compartments, and a clinical teal upper rim",
+      "target_size_cm": "30,7.5,20",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineBoxLid",
+      "description": "A flat rectangular translucent-white organizer lid with rounded corners, clinical teal perimeter trim, and a small raised front grip tab",
+      "target_size_cm": "30,2.5,20",
+      "animate": "no",
+      "rest": "flat_on_surface"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineBottleBlue",
+      "description": "A cylindrical matte white plastic pill bottle with a ribbed clinical-blue screw cap and a clean wrap-around light-blue label band",
+      "target_size_cm": "4.5,7.2,4.5",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineVialAmber",
+      "description": "A tall translucent amber cylindrical prescription vial with a white child-resistant snap cap and a crisp white front label",
+      "target_size_cm": "4.2,7.5,4.2",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineBlisterPack",
+      "description": "A slim rectangular silver foil and clinical-teal plastic tablet blister card with six raised oval capsule domes in two neat rows",
+      "target_size_cm": "5,7.0,1.8",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineInhalerTeal",
+      "description": "An L-shaped clinical-teal plastic metered-dose inhaler boot with a silver-white top canister and a matte white mouthpiece cap",
+      "target_size_cm": "4.5,7.5,3.5",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "mesh",
+      "name": "MedicineCartonCoral",
+      "description": "A compact rectangular matte white and soft-coral medicine carton with clean stripe accents and crisp folded edges",
+      "target_size_cm": "4.5,6.8,3.5",
+      "animate": "no",
+      "rest": "upright"
+    },
+    {
+      "type": "sfx",
+      "name": "BoxToggleSfx",
+      "description": "crisp plastic organizer latch click and gentle lid slide"
+    },
+    {
+      "type": "sfx",
+      "name": "DoseSwitchSfx",
+      "description": "soft warm two-note chime indicating a scheduled dose is due"
+    },
+    {
+      "type": "sfx",
+      "name": "MedicineTakenSfx",
+      "description": "gentle positive confirmation chime for marking a medicine taken"
+    },
+    {
+      "type": "icon",
+      "name": "wb_sunny",
+      "description": "Morning dose button icon"
+    },
+    {
+      "type": "icon",
+      "name": "light_mode",
+      "description": "Noon dose button icon"
+    },
+    {
+      "type": "icon",
+      "name": "bedtime",
+      "description": "Night dose button icon"
+    },
+    {
+      "type": "icon",
+      "name": "check_circle",
+      "description": "Taken confirmation button icon"
+    },
+    {
+      "type": "icon",
+      "name": "medication",
+      "description": "Prescription card medicine header icon"
+    },
+    {
+      "type": "icon",
+      "name": "close",
+      "description": "Put back or close prescription card button icon"
+    },
+    {
+      "type": "ui",
+      "name": "DoseSelectorUI",
+      "description": "Three-dose daily time selector anchored along the back edge of the medicine box with active dose and due count readout",
+      "elements": [
+        {
+          "element": "hud-panel",
+          "name": "doseStatusPanel",
+          "description": "Compact status header showing active dose period and how many medicines are still due",
+          "labels": ["MORNING DOSE", "5 of 5 due"],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "morningButton",
+          "description": "Large button to select the Morning dose time",
+          "labels": ["Morning"],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "noonButton",
+          "description": "Large button to select the Noon dose time",
+          "labels": ["Noon"],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "nightButton",
+          "description": "Large button to select the Night dose time",
+          "labels": ["Night"],
+          "container": "frame"
+        }
+      ]
+    },
+    {
+      "type": "ui",
+      "name": "PrescriptionCardUI",
+      "description": "High-contrast floating prescription card appearing beside the held or selected medicine, starts hidden",
+      "elements": [
+        {
+          "element": "hud-panel",
+          "name": "prescriptionInfoPanel",
+          "description": "High-contrast card displaying medicine name, dosage instructions, and scheduled times on a subtle dark backing",
+          "labels": ["Amoxicillin 500mg", "1 capsule with water", "Take: Morning & Night", "Due now"],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "takenButton",
+          "description": "Large primary Taken button that marks the medicine done for the active dose and hides the card",
+          "labels": ["Taken"],
+          "container": "frame"
+        },
+        {
+          "element": "button",
+          "name": "putBackButton",
+          "description": "Secondary button to put the medicine back into the box and hide the card",
+          "labels": ["Put Back"],
+          "container": "frame"
+        }
+      ]
+    }
+  ]
+}

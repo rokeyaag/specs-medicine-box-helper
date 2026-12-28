@@ -1,0 +1,63 @@
+- !<AssetImportMetadata/de344fbc-aea5-411b-aead-9235e8e4eb97>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 5ba160d2-d011-4bb6-8d5d-26161dd98ae2
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 5ba160d2-d011-4bb6-8d5d-26161dd98ae2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 4d9760d6-ed76-4972-9089-bd796274a435
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/4d9760d6-ed76-4972-9089-bd796274a435>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e390f695-253b-48c1-8ec3-13555cba03fa
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    boxToggleAudio: false
+    doseSwitchAudio: false
+    medicineTakenAudio: false
+    sfxVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - boxToggleAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      doseSwitchAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      medicineTakenAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      sfxVolume: 0.800000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">MedicineBoxAudioController – Low-latency UI & box SFX</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Component.AudioComponent boxToggleAudio {"hint":"Optional AudioComponent for lid open/close SFX (auto-created if omitted)"}'
+    - '// @input Component.AudioComponent doseSwitchAudio {"hint":"Optional AudioComponent for dose switch chime (auto-created if omitted)"}'
+    - '// @input Component.AudioComponent medicineTakenAudio {"hint":"Optional AudioComponent for medicine taken chime (auto-created if omitted)"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float sfxVolume = 0.8 {"hint":"Master volume multiplier for interaction SFX", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'

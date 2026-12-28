@@ -1,0 +1,75 @@
+- !<AssetImportMetadata/7e15c4a6-e6e8-4bf5-9279-3408ec0e3c95>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 49dd7e64-cf26-4497-a113-1520943f2359
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 49dd7e64-cf26-4497-a113-1520943f2359
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f0c2d2b2-141f-4c53-a418-3e29598fab9a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f0c2d2b2-141f-4c53-a418-3e29598fab9a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6a7c6e77-a175-4a6c-a9ee-3a4696d20f9b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audioController: false
+    boxController: false
+    cardOffsetYCm: false
+    cardOffsetZCm: false
+    debugColliders: false
+    defaultDose: false
+    doseSelectorUI: false
+    prescriptionCardUI: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - doseSelectorUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      prescriptionCardUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      boxController: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      audioController: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      debugColliders: false
+      defaultDose: Morning
+      cardOffsetYCm: !<float> 15.000000
+      cardOffsetZCm: !<float> 2.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">MedicineBoxMain – Experience Orchestrator</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input AssignableType_1 doseSelectorUI {"hint":"Dose selector UI panel component"}'
+    - '// @input AssignableType_2 prescriptionCardUI {"hint":"Floating prescription card UI component"}'
+    - '// @input AssignableType_3 boxController {"hint":"Medicine box lid and 5 medicine interaction controller"}'
+    - '// @input AssignableType_4 audioController {"hint":"Audio controller for box, dose, and confirmation SFX"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input bool debugColliders {"hint":"Render wireframes on all ColliderComponent / BodyComponent nodes"}'
+    - '// @input string defaultDose = "Morning" {"hint":"Initial daily dose period active at launch", "widget":"combobox", "values":[{"label":"Morning", "value":"Morning"}, {"label":"Noon", "value":"Noon"}, {"label":"Night", "value":"Night"}]}'
+    - '// @input float cardOffsetYCm = 22 {"hint":"Vertical offset (cm) above the held/selected medicine for the prescription card"}'
+    - '// @input float cardOffsetZCm = 4 {"hint":"Forward Z offset (cm) toward the user for the prescription card"}'
+    - '// @ui {"widget":"group_end"}'

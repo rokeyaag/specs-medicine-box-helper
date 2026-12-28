@@ -1,0 +1,136 @@
+- !<AssetImportMetadata/476aea1d-6793-41b2-ad39-83f349695074>
+  ImportedAssetIds:
+    .hidden/ClinicalTeal: !<reference> 7de2899b-8d0d-44d6-bec5-cd50dcad011d
+    26ba073d67b9d0dd: !<reference> 18eddc44-e753-47b5-9e71-ec48859a80fa
+    834359e0fe7f1e93: !<reference> ca886aa0-c57f-40df-93af-88c8e4e7b7ff
+    88ab437fd121cc69: !<reference> f2b49317-f022-412a-af26-8cecbe5f76cc
+    8c2c6f3cf8d060fd: !<reference> 6dd42bdc-80fc-433a-9f6f-a49f757bf7ac
+    Materials/ClinicalTeal: !<reference> d31bf6bd-b1ef-4a74-8baa-55f0baebf647
+    Materials/ClinicalTeal|ClinicalTeal|GraphPassInfo: !<reference> b4a8f2d0-bfc5-4e71-9d5f-a9aeca433fe9
+    Materials/MouthpieceCapWhite: !<reference> c9376d7c-ebed-4f36-9758-bea77aa16e31
+    Materials/MouthpieceCapWhite|MouthpieceCapWhite|GraphPassInfo: !<reference> 153f2f8a-73d0-4c7b-b644-b67f046cb944
+    Materials/SilverCanister: !<reference> 2f114f1f-057a-42d1-beb6-3598135a693a
+    Materials/SilverCanister|SilverCanister|GraphPassInfo: !<reference> 3f7a3c0b-c1eb-4974-accc-bc94d65a8d6c
+    Meshes/MedicineInhalerTeal: !<reference> d6725f05-9d93-49b6-b659-6233b861b750
+    Meshes/MedicineInhalerTeal1: !<reference> ba1ee041-a271-4096-b33b-c56327c61b9d
+    Meshes/MedicineInhalerTeal2: !<reference> 58e04727-391e-4bfd-ab75-c9d2566c01ab
+    Scene: !<reference> 7675bf14-a229-4d7c-97db-0641c45acae9
+    c74727c9bdf8c1aa: !<reference> fb5b8631-0877-431b-a97a-c55c368f4880
+    f7d5b55d480d0d48: !<reference> 32bd4731-9af0-4932-b050-dd672469f173
+    fe3c038a8297e9d4: !<reference> dc4a83c9-7429-445c-b5a9-6ef8979028b6
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 7675bf14-a229-4d7c-97db-0641c45acae9
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 195ebc3d-fafb-4ac4-a6f8-6cec34222ddd
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/18eddc44-e753-47b5-618e-13b77a657f05>
+  PrefabRemaps:
+    []
+  Name: MedicineInhalerTeal
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f2b49317-f022-412a-50d9-731341a08933
+  Components:
+    []
+- !<ObjectPrefabAssetData/195ebc3d-fafb-4ac4-a6f8-6cec34222ddd>
+  Prototype: !<ObjectOwner/2be5396a-64b8-40fd-91f7-ff44ab54f2c0>
+    PackagePath: ""
+    objects:
+      - !<own> 18eddc44-e753-47b5-618e-13b77a657f05
+- !<SceneObject/6dd42bdc-80fc-433a-6090-5b608a840853>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d1f85e3f-eca4-466b-736d-f3bd31dff12e
+  Components:
+    []
+- !<RenderMeshVisual/88a03b14-eed2-4af4-463d-65a9201bf38d>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    []
+  Mesh: !<reference> 1a35c740-d783-4272-ba9a-77f92957c46b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d1f85e3f-eca4-466b-736d-f3bd31dff12e>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 88a03b14-eed2-4af4-463d-65a9201bf38d
+- !<SceneObject/f2b49317-f022-412a-50d9-731341a08933>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6dd42bdc-80fc-433a-6090-5b608a840853
+  Components:
+    []

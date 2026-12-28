@@ -1,0 +1,11 @@
+{
+  "step": "audit-runtime",
+  "status": "ok",
+  "errors": [],
+  "deviations": [],
+  "retries": 0,
+  "issues": [],
+  "project_saved": true,
+  "debris_found": [],
+  "runtime_log_status": "clean"
+}

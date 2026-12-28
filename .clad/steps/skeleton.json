@@ -1,0 +1,73 @@
+{
+  "step": "skeleton",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "VirtualScene _prefab with @asset:GeneratedMeshes/<Name>.glb failed with 'Prefab not found' because each GLB contains multiple sub-assets sharing that path; resolved ObjectPrefab UUIDs via asset-graphql and instantiated all 8 <Name>Mesh children in the second apply using @id:<uuid>.",
+    "Left transform omitted on _prefab <Name>Mesh children so each preserves its GLB import localPosition [0,0,0] and localScale [100,100,100] (m-to-cm) under the [1,1,1]-scaled <Name> wrapper."
+  ],
+  "retries": 1,
+  "applies_used": 2,
+  "created_roots": [
+    "Content",
+    "VirtualTable",
+    "MedicineBoxBase",
+    "MedicineBoxLid",
+    "MedicineBottleBlue",
+    "MedicineVialAmber",
+    "MedicineBlisterPack",
+    "MedicineInhalerTeal",
+    "MedicineCartonCoral"
+  ],
+  "instantiated": [
+    {
+      "mesh": "GeneratedMeshes/VirtualTable.glb",
+      "object_name": "VirtualTable/VirtualTableMesh",
+      "position_cm": { "x": 0, "y": -29, "z": -70 },
+      "count": 1
+    },
+    {
+      "mesh": "GeneratedMeshes/MedicineBoxBase.glb",
+      "object_name": "MedicineBoxBase/MedicineBoxBaseMesh",
+      "position_cm": { "x": 0, "y": -25, "z": -70 },
+      "count": 1
+    },
+    {
+      "mesh": "GeneratedMeshes/MedicineBoxLid.glb",
+      "object_name": "MedicineBoxLid/MedicineBoxLidMesh",
+      "position_cm": { "x": 0, "y": -17.5, "z": -70 },
+      "count": 1
+    },
+    {
+      "mesh": "GeneratedMeshes/MedicineBottleBlue.glb",
+      "object_name": "MedicineBottleBlue/MedicineBottleBlueMesh",
+      "position_cm": { "x": -10.8, "y": -23.8, "z": -70 },
+      "count": 1
+    },
+    {
+      "mesh": "GeneratedMeshes/MedicineVialAmber.glb",
+      "object_name": "MedicineVialAmber/MedicineVialAmberMesh",
+      "position_cm": { "x": -5.4, "y": -23.8, "z": -70 },
+      "count": 1
+    },
+    {
+      "mesh": "GeneratedMeshes/MedicineBlisterPack.glb",
+      "object_name": "MedicineBlisterPack/MedicineBlisterPackMesh",
+      "position_cm": { "x": 0, "y": -23.8, "z": -70 },
+      "count": 1
+    },
+    {
+      "mesh": "GeneratedMeshes/MedicineInhalerTeal.glb",
+      "object_name": "MedicineInhalerTeal/MedicineInhalerTealMesh",
+      "position_cm": { "x": 5.4, "y": -23.8, "z": -70 },
+      "count": 1
+    },
+    {
+      "mesh": "GeneratedMeshes/MedicineCartonCoral.glb",
+      "object_name": "MedicineCartonCoral/MedicineCartonCoralMesh",
+      "position_cm": { "x": 10.8, "y": -23.8, "z": -70 },
+      "count": 1
+    }
+  ],
+  "visible_confirmed": true
+}

@@ -1,0 +1,79 @@
+{
+  "step": "ui",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Used Assets/Icons/cancel.png for PutBackButton icon instead of close.png because icon selection produced cancel.png on disk.",
+    "Skipped RecompileTypeScriptTool per step instructions while sibling scripts step writes Assets/Scripts/*.ts."
+  ],
+  "retries": 0,
+  "modules": [
+    {
+      "path": "Assets/Scripts/MedicineBoxDoseSelectorUI.ts",
+      "class_name": "MedicineBoxDoseSelectorUI",
+      "public_methods": [
+        "setActiveDose(doseLabel: string, dueCount: number, totalForDose: number): void",
+        "setBoxStatus(isOpen: boolean): void",
+        "selectDoseForTest(dose: string): void"
+      ],
+      "events": [
+        "onSelectDose: PublicApi<string>"
+      ],
+      "button_objects": [
+        "MorningButton",
+        "NoonButton",
+        "NightButton"
+      ]
+    },
+    {
+      "path": "Assets/Scripts/MedicineBoxPrescriptionCardUI.ts",
+      "class_name": "MedicineBoxPrescriptionCardUI",
+      "public_methods": [
+        "showPrescription(medicineId: string, name: string, dosage: string, scheduleText: string, statusText: string, canMarkTaken: boolean): void",
+        "hidePrescription(): void",
+        "setCardWorldPosition(worldPos: vec3): void",
+        "isCardVisible(): boolean"
+      ],
+      "events": [
+        "onMarkTaken: PublicApi<string>",
+        "onPutBack: PublicApi<string>"
+      ],
+      "button_objects": [
+        "TakenButton",
+        "PutBackButton"
+      ]
+    }
+  ],
+  "ui_packages": {
+    "UIKit": {
+      "installed_version": "4.0.0",
+      "contract": "installed UIKit docs",
+      "imports_verified": true
+    },
+    "InteractionKit": {
+      "installed_version": "4.0.0"
+    }
+  },
+  "package_doc_provenance": {
+    "UIKit": {
+      "version": "4.0.0",
+      "docs_read": [
+        "README.md",
+        "Docs/cheat-sheet.md",
+        "Docs/components.md",
+        "Docs/layout.md",
+        "Docs/lifecycle.md",
+        "Docs/content-theme.md",
+        "Docs/examples.md",
+        "Docs/troubleshooting.md",
+        "Docs/api-status.md"
+      ]
+    },
+    "InteractionKit": {
+      "version": "4.0.0",
+      "docs_read": [
+        "README.md"
+      ]
+    }
+  }
+}

@@ -1,0 +1,136 @@
+- !<AssetImportMetadata/7a62d3c2-00e4-4989-ace6-2bcb984ee829>
+  ImportedAssetIds:
+    .hidden/MatteWhite: !<reference> 596de5ad-29e7-4648-a103-83260422f6a7
+    26ba073d67b9d0dd: !<reference> 315a845f-f66e-4726-b0a4-776b612485f3
+    3afe000bfcf886c4: !<reference> 50ddfa9a-0330-42cc-b193-31b52c2abc64
+    88ab437fd121cc69: !<reference> fda0aafd-6759-4c51-9f49-908a25bb59ec
+    8c2c6f3cf8d060fd: !<reference> 97f66912-3825-472e-ab59-28779e2595da
+    Materials/MatteWhite: !<reference> 3e2c3425-e13f-4734-8633-b2143af4b2f1
+    Materials/MatteWhite|MatteWhite|GraphPassInfo: !<reference> 19de3604-a727-4dac-a2f1-dd1326e32513
+    Materials/SlateAccent: !<reference> 02673be5-bdc9-41e6-8788-33f7c5a46d56
+    Materials/SlateAccent|SlateAccent|GraphPassInfo: !<reference> 42e00519-8fe4-43a9-ab0b-bf7b242e71b0
+    Materials/SoftCoral: !<reference> 01fbed60-3eca-4dbf-a12e-95eacb1bf14c
+    Materials/SoftCoral|SoftCoral|GraphPassInfo: !<reference> 3f1a09da-c7a5-425a-8be5-2b7bd3f9124b
+    Meshes/MedicineCartonCoral: !<reference> d93d8ec1-66ea-4183-9d59-c60357f37d88
+    Meshes/MedicineCartonCoral1: !<reference> bc911683-2a53-4b41-b22b-fd3003a46b2f
+    Meshes/MedicineCartonCoral2: !<reference> 47838b33-8f62-4c83-aef3-5eb04d50d0fd
+    Scene: !<reference> f3bf6cf6-d0ae-453f-a954-df641689f101
+    a77a800c494a4d63: !<reference> 9a3e239d-9466-4712-b833-359e65d65bae
+    b77892ff8f80dfb1: !<reference> 05c9cb42-6648-46d8-a874-f7f1bb5e83f7
+    bcdeb5b497c12fe7: !<reference> 2a4cbde5-a87d-4d46-844d-570544d6dfa1
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> f3bf6cf6-d0ae-453f-a954-df641689f101
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 90f1d167-e212-4147-9787-0c12166e1798
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/315a845f-f66e-4726-4f5b-88949edb7a0c>
+  PrefabRemaps:
+    []
+  Name: MedicineCartonCoral
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fda0aafd-6759-4c51-60b6-6f75da44a613
+  Components:
+    []
+- !<SceneObject/4b3a2550-bd2f-448f-4c8f-356c8ec788ee>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b43f6570-4054-4a90-433e-4299525b9405
+- !<ObjectPrefabAssetData/90f1d167-e212-4147-9787-0c12166e1798>
+  Prototype: !<ObjectOwner/459b040a-c4e4-4005-abea-b6dcae57083f>
+    PackagePath: ""
+    objects:
+      - !<own> 315a845f-f66e-4726-4f5b-88949edb7a0c
+- !<SceneObject/97f66912-3825-472e-54a6-d78861da6a25>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4b3a2550-bd2f-448f-4c8f-356c8ec788ee
+  Components:
+    []
+- !<RenderMeshVisual/b43f6570-4054-4a90-433e-4299525b9405>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    []
+  Mesh: !<reference> b5f95986-303b-4e47-b3a9-ae6c0fba6bf8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/fda0aafd-6759-4c51-60b6-6f75da44a613>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 97f66912-3825-472e-54a6-d78861da6a25
+  Components:
+    []

@@ -1,0 +1,175 @@
+{
+  "step": "mesh",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "is_authorized is false and blender_available is false: dropped SPECS text-to-3D and Blender voxel per build-mesh Signed out rule; generated upgraded multi-part PBR GLBs via offline primitive mesh generator (backend: primitive, backend_reason: signed_out)."
+  ],
+  "retries": 0,
+  "rebind": {
+    "skipped": true,
+    "reason": "generated before skeleton placement"
+  },
+  "meshes": [
+    {
+      "name": "VirtualTable",
+      "path": "Assets/GeneratedMeshes/VirtualTable.glb",
+      "status": "ok",
+      "backend": "primitive",
+      "backend_reason": "signed_out",
+      "aabb_cm": [65.0, 4.0, 40.0],
+      "aabb_center_offset_cm": [0.0, 2.0, 0.0],
+      "aabb_min_cm": [-32.5, 0.0, -20.0],
+      "forward_axis": "-Z",
+      "upright": true,
+      "completeness": "verified",
+      "grounded": true,
+      "normalized": true,
+      "size_warning": false,
+      "rebind": {
+        "skipped": true,
+        "reason": "generated before skeleton placement"
+      }
+    },
+    {
+      "name": "MedicineBoxBase",
+      "path": "Assets/GeneratedMeshes/MedicineBoxBase.glb",
+      "status": "ok",
+      "backend": "primitive",
+      "backend_reason": "signed_out",
+      "aabb_cm": [30.0, 7.5, 20.0],
+      "aabb_center_offset_cm": [0.0, 3.75, 0.0],
+      "aabb_min_cm": [-15.0, 0.0, -10.0],
+      "forward_axis": "-Z",
+      "upright": true,
+      "completeness": "verified",
+      "grounded": true,
+      "normalized": true,
+      "size_warning": false,
+      "rebind": {
+        "skipped": true,
+        "reason": "generated before skeleton placement"
+      }
+    },
+    {
+      "name": "MedicineBoxLid",
+      "path": "Assets/GeneratedMeshes/MedicineBoxLid.glb",
+      "status": "ok",
+      "backend": "primitive",
+      "backend_reason": "signed_out",
+      "aabb_cm": [30.0, 2.5, 20.0],
+      "aabb_center_offset_cm": [0.0, 1.25, 0.0],
+      "aabb_min_cm": [-15.0, 0.0, -10.0],
+      "forward_axis": "-Z",
+      "upright": true,
+      "completeness": "verified",
+      "grounded": true,
+      "normalized": true,
+      "size_warning": false,
+      "rebind": {
+        "skipped": true,
+        "reason": "generated before skeleton placement"
+      }
+    },
+    {
+      "name": "MedicineBottleBlue",
+      "path": "Assets/GeneratedMeshes/MedicineBottleBlue.glb",
+      "status": "ok",
+      "backend": "primitive",
+      "backend_reason": "signed_out",
+      "aabb_cm": [4.5, 7.2, 4.5],
+      "aabb_center_offset_cm": [0.0, 3.6, 0.0],
+      "aabb_min_cm": [-2.25, 0.0, -2.25],
+      "forward_axis": "-Z",
+      "upright": true,
+      "completeness": "verified",
+      "grounded": true,
+      "normalized": true,
+      "size_warning": false,
+      "rebind": {
+        "skipped": true,
+        "reason": "generated before skeleton placement"
+      }
+    },
+    {
+      "name": "MedicineVialAmber",
+      "path": "Assets/GeneratedMeshes/MedicineVialAmber.glb",
+      "status": "ok",
+      "backend": "primitive",
+      "backend_reason": "signed_out",
+      "aabb_cm": [4.2, 7.5, 4.2],
+      "aabb_center_offset_cm": [0.0, 3.75, 0.0],
+      "aabb_min_cm": [-2.1, 0.0, -2.1],
+      "forward_axis": "-Z",
+      "upright": true,
+      "completeness": "verified",
+      "grounded": true,
+      "normalized": true,
+      "size_warning": false,
+      "rebind": {
+        "skipped": true,
+        "reason": "generated before skeleton placement"
+      }
+    },
+    {
+      "name": "MedicineBlisterPack",
+      "path": "Assets/GeneratedMeshes/MedicineBlisterPack.glb",
+      "status": "ok",
+      "backend": "primitive",
+      "backend_reason": "signed_out",
+      "aabb_cm": [5.0, 7.0, 1.8],
+      "aabb_center_offset_cm": [0.0, 3.5, 0.0],
+      "aabb_min_cm": [-2.5, 0.0, -0.9],
+      "forward_axis": "-Z",
+      "upright": true,
+      "completeness": "verified",
+      "grounded": true,
+      "normalized": true,
+      "size_warning": false,
+      "rebind": {
+        "skipped": true,
+        "reason": "generated before skeleton placement"
+      }
+    },
+    {
+      "name": "MedicineInhalerTeal",
+      "path": "Assets/GeneratedMeshes/MedicineInhalerTeal.glb",
+      "status": "ok",
+      "backend": "primitive",
+      "backend_reason": "signed_out",
+      "aabb_cm": [4.5, 7.5, 3.5],
+      "aabb_center_offset_cm": [0.0, 3.75, 0.0],
+      "aabb_min_cm": [-2.25, 0.0, -1.75],
+      "forward_axis": "-Z",
+      "upright": true,
+      "completeness": "verified",
+      "grounded": true,
+      "normalized": true,
+      "size_warning": false,
+      "rebind": {
+        "skipped": true,
+        "reason": "generated before skeleton placement"
+      }
+    },
+    {
+      "name": "MedicineCartonCoral",
+      "path": "Assets/GeneratedMeshes/MedicineCartonCoral.glb",
+      "status": "ok",
+      "backend": "primitive",
+      "backend_reason": "signed_out",
+      "aabb_cm": [4.5, 6.8, 3.5],
+      "aabb_center_offset_cm": [0.0, 3.4, 0.0],
+      "aabb_min_cm": [-2.25, 0.0, -1.75],
+      "forward_axis": "-Z",
+      "upright": true,
+      "completeness": "verified",
+      "grounded": true,
+      "normalized": true,
+      "size_warning": false,
+      "rebind": {
+        "skipped": true,
+        "reason": "generated before skeleton placement"
+      }
+    }
+  ]
+}

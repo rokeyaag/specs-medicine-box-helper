@@ -1,0 +1,90 @@
+- !<AssetImportMetadata/0a441bc3-d6c0-45ab-9ad0-08112410a5a9>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 74f6bcbb-85ee-46b0-b740-c98d21ab529b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 74f6bcbb-85ee-46b0-b740-c98d21ab529b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0a654b72-a771-4546-ac5d-2fe60a0acb82
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0a654b72-a771-4546-ac5d-2fe60a0acb82>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: da6ba01d-d58e-4137-b153-dfbddd512314
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    blisterPackObject: false
+    bottleBlueObject: false
+    boxLidInteractable: false
+    boxLidObject: false
+    cartonCoralObject: false
+    debugColliders: false
+    dueHighlightColor: false
+    dueHighlightMaterial: false
+    inhalerTealObject: false
+    lidOpenLiftYCm: false
+    lidOpenSlideZCm: false
+    putBackRadiusCm: false
+    vialAmberObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - boxLidObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      boxLidInteractable: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      bottleBlueObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      vialAmberObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      blisterPackObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      inhalerTealObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cartonCoralObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dueHighlightMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      debugColliders: false
+      lidOpenSlideZCm: !<float> -21.000000
+      lidOpenLiftYCm: 0.500000
+      putBackRadiusCm: !<float> 7.000000
+      dueHighlightColor: !<Vec4> {x: 0.180000, y: 0.920000, z: 0.820000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">MedicineBoxController – Lid, grab/pinch & due indicators</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input SceneObject boxLidObject {"hint":"Wrapper SceneObject for MedicineBoxLid"}'
+    - '// @input AssignableType_1 boxLidInteractable {"hint":"Optional pre-attached Interactable on boxLidObject"}'
+    - '// @input SceneObject bottleBlueObject {"hint":"Wrapper SceneObject for MedicineBottleBlue"}'
+    - '// @input SceneObject vialAmberObject {"hint":"Wrapper SceneObject for MedicineVialAmber"}'
+    - '// @input SceneObject blisterPackObject {"hint":"Wrapper SceneObject for MedicineBlisterPack"}'
+    - '// @input SceneObject inhalerTealObject {"hint":"Wrapper SceneObject for MedicineInhalerTeal"}'
+    - '// @input SceneObject cartonCoralObject {"hint":"Wrapper SceneObject for MedicineCartonCoral"}'
+    - '// @input Asset.Material dueHighlightMaterial {"hint":"Optional material cloned for due-highlight slot rings"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input bool debugColliders {"hint":"Render collider wireframes for hit-zone debugging"}'
+    - '// @input float lidOpenSlideZCm = -21 {"hint":"Local/world Z slide offset (cm) when the lid is open"}'
+    - '// @input float lidOpenLiftYCm = 0.5 {"hint":"Local/world Y lift offset (cm) when the lid slides open"}'
+    - '// @input float putBackRadiusCm = 7 {"hint":"Snap-back radius (cm) around a compartment slot on release"}'
+    - '// @input vec4 dueHighlightColor = "{0.18, 0.92, 0.82, 1.0}" {"hint":"Highlight color for due medicine slot rings", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

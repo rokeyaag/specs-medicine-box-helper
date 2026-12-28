@@ -1,0 +1,37 @@
+{
+  "step": "sfx",
+  "status": "ok",
+  "errors": [],
+  "deviations": [],
+  "retries": 0,
+  "rendered": [
+    {
+      "name": "BoxToggleSfx",
+      "path": "Assets/GeneratedSFX/BoxToggleSfx.wav",
+      "bytes": 88240,
+      "duration_s": 0.5,
+      "peak_db": -0.45,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "name": "DoseSwitchSfx",
+      "path": "Assets/GeneratedSFX/DoseSwitchSfx.wav",
+      "bytes": 344020,
+      "duration_s": 1.95,
+      "peak_db": -0.45,
+      "channels": 2,
+      "sample_rate": 44100
+    },
+    {
+      "name": "MedicineTakenSfx",
+      "path": "Assets/GeneratedSFX/MedicineTakenSfx.wav",
+      "bytes": 303132,
+      "duration_s": 1.718,
+      "peak_db": -0.45,
+      "channels": 2,
+      "sample_rate": 44100
+    }
+  ],
+  "failed": []
+}
