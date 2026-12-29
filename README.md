@@ -2,7 +2,8 @@
 
 An interactive spatial medicine companion built for **SPECS** in Lens Studio (`5.26.0`), designed around a single everyday spatial moment: standing at your table with a 5-compartment medicine box, opening the lid, lifting or pinching a due medicine to read its name, dosage, and schedule right beside your hand, and clearing the card when you put the medicine down or mark it **Taken**.
 
-See the full design specification in [`devpost/design-brief.md`](devpost/design-brief.md) and a ready-to-use Devpost write-up & demo recording guide in [`devpost/submission-draft.md`](devpost/submission-draft.md).
+See the full design specification in [`devpost/design-brief.md`](devpost/design-brief.md) and a ready-to-use Devpost write-up & demo recording guide in [`devpost/submission-draft.md`](devpost/submission-draft.md).  
+📖 **বাংলায় সম্পূর্ণ ডকুমেন্টেশন পড়ুন:** [`README.bn.md`](README.bn.md) | [`devpost/bangla-guide.md`](devpost/bangla-guide.md)
 
 ---
 
